@@ -1,12 +1,3 @@
-# Challenge reference files (used during development, not part of your solution)
-spec/
-guidance/
-AGENTS.md
-CLAUDE.md
-README-template.md
-preview.jpg
-data/README.md
-
 # Dependencies
 node_modules/
 .pnp/
